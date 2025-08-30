@@ -1,0 +1,10 @@
+test/
+*.test.js
+.eslintrc*
+.prettierrc*
+.editorconfig
+.github/
+*.md
+!README.md
+coverage/
+.nyc_output/

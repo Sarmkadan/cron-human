@@ -1,0 +1,40 @@
+{
+  "name": "@sarmkadan/cron-human",
+  "version": "1.0.0",
+  "description": "Cron expression parser with human-readable descriptions and next-run calculation",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/cron-human"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/cron-human/issues"
+  },
+  "keywords": [
+    "cron",
+    "parser",
+    "scheduler",
+    "human-readable",
+    "timer",
+    "job",
+    "cron-expression",
+    "cron-parser",
+    "next-run",
+    "schedule"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/"
+  ],
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "scripts": {
+    "test": "node test/index.test.js"
+  }
+}
